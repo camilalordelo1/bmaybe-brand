@@ -3,7 +3,7 @@ set -euo pipefail
 umask 077
 pasta=${MAYBE_BACKUP_DIRECTORY:-/srv/beauty/data}
 test -d "$pasta"
-mapfile -t arquivos < <(find "$pasta" -maxdepth 1 -type f -name 'beautymaybe_operational.db.backup-*' -printf '%f\n' | sort -r)
+mapfile -t arquivos < <(find "$pasta" -maxdepth 1 -type f -name 'beautymaybe_operational.db.backup-*' -printf '%f\n' | grep -E '^beautymaybe_operational\.db\.backup-[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}-[0-9]{2}-[0-9]{2}-[0-9]{3}Z$' | sort -r)
 compactados=0
 for nome in "${arquivos[@]:2}"; do
  [[ "$nome" =~ ^beautymaybe_operational\.db\.backup-[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}-[0-9]{2}-[0-9]{2}-[0-9]{3}Z$ ]] || continue
