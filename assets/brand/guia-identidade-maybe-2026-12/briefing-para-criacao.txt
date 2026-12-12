@@ -1,0 +1,11 @@
+Crie para a Maybe seguindo este guia de identidade visual.
+Use o logo original anexado, sem redesenhar, redigitar ou deformar.
+Paleta: rosa #E91678, branco #FFFFFF e amarelo #FFE36A nos detalhes.
+Títulos: Bricolage Grotesque, pesos 700–800. Textos e informações: DM Sans, pesos 400–700.
+Mantenha o layout limpo, com respiro, leitura fácil e uma mensagem principal.
+Em enquetes, destaque a pergunta e o pedido para responder ou comentar.
+Fale com proximidade e atenção à cliente. Em conteúdo educativo, priorize a dúvida ou solução; indique produtos quando fizer sentido.
+Prefira fotos reais dos produtos, texturas e ilustrações de ingredientes. Preserve embalagens e rótulos.
+Formato e dimensões: [preencher].
+Mensagem principal: [preencher].
+Texto obrigatório, data, horário, preço e produto: [preencher].
